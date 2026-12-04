@@ -49,31 +49,6 @@ END;
 
 
 
-DECLARE @units  [Itm].[UnitofmessureTableType] 
-
-INSERT INTO @units
-
- (
-
-   
-	Name,
-	Code,
-	IsActive,
-	IsDeleted,
-	CreatedById,
-	ModifiedById,
-    CreatedOn,
-    ModifiedOn
-
-  ) 
-
-
-  VALUES
-
-
-  ('iPhone 18','MOB003',1,1,2,2,GETDATE(),GETDATE());
-
-  EXEC  [Itm].[Insertunitofmessure] @units=@units;
 
 
 

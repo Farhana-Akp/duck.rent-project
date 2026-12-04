@@ -29,6 +29,5 @@ END;
 
 
 
-EXEC  [Itm].[Getitems];
 
 

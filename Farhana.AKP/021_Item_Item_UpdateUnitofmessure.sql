@@ -39,29 +39,5 @@ BEGIN
 
 
 
-DECLARE   @units [Itm].[UnitofmessureTableType] 
-
- INSERT INTO @units
-
-  (
-	Id,
-	Name,
-	Code,
-	IsActive,
-	IsDeleted,
-	CreatedById,
-	ModifiedById,
-    ModifiedOn
-
-
-  )
-
-
-
-   VALUES
-
-	 (1,'iPhone 16','MOB002',1,0,2,1,GETDATE());
-
-EXEC [Itm].[Updateunitofmessure] @units=@units;
 
 

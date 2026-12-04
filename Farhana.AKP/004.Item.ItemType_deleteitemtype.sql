@@ -22,12 +22,3 @@ CREATE PROCEDURE [Itm].[Deleteitemtype]
  END;
 
 
- DECLARE  @ids [Itm].[ItemTypeTableType]
-
-    INSERT INTO @ids (Id)
-
-      VALUES
-
-      (8);
-
- EXEC  [Itm].[Deleteitemtype] @ids=@ids;

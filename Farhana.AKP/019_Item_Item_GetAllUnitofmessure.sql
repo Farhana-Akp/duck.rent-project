@@ -31,7 +31,6 @@ BEGIN
 END;
 
 
-EXEC  [Itm].[Getunitofmessure];
 
 
 

@@ -29,20 +29,3 @@ END;
 
 
 
-DECLARE @items [Itm].[ItemRetailTableType] 
-
-  INSERT INTO @items
-
-   (
-     Id,
-     ItemId,
-	 Amount
-
-   )
-
-  VALUES
-
-	(1,3,60000);
-
-EXEC [Itm].[Updateretailitems] @items=@items;
-

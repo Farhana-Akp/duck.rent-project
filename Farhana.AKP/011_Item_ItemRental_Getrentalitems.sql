@@ -21,4 +21,3 @@ SELECT
 END;
 
 
-EXEC  [Itm].[Getitemrental];

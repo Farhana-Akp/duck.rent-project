@@ -30,24 +30,3 @@ CREATE PROCEDURE [Itm].[Updateitemrental]
 END;
 
 
-DECLARE @items [Itm].[ItemRentalTableType]
-
-  INSERT INTO @items
-
-  (
-
-    Id,
-    ItemId,        
-    AmountPerHour,  
-    AmountPerDay,  
-    MinDays,       
-    MaxDays 
-
-
-   )
-
-   VALUES
-
-	(3,3,200,2800,20,25);
-
-EXEC [Itm].[Updateitemrental] @items=@items;

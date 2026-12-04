@@ -36,25 +36,6 @@ END;
 
 
 
- DECLARE  @items [Itm].[ItemTypeTableType];
-
-     INSERT INTO @items
-	  
-	  (
-	    Name,
-	    Code,
-	    Description,
-	    IsActive,
-	    CreatedAt,
-	    ModifiedAt
-	)
-	    
-    VALUES
-
-	 ('MOBILE','MOB','SAMSUNG',1,GETDATE(),GETDATE()),
-	 ('WATCH','WAT','SAMSUNG',1,GETDATE(),GETDATE());
-
- EXEC [Itm].[Insertitemtype] @items=@items;
-
+ 
 
 

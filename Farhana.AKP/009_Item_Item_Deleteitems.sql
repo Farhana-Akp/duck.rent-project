@@ -24,16 +24,4 @@ CREATE PROCEDURE [Itm].[Deleteitems]
 
 
 
- DECLARE  @items [Itm].[ItemTableType]
-
-
- INSERT INTO @items (Id)
-
-   VALUES
-
-   (2);
-
-
- EXEC [Itm].[Deleteitems] @items=@items;
-
-   
+ 

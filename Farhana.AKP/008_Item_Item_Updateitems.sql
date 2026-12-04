@@ -35,30 +35,3 @@
 END;
 
 
-DECLARE @items [Itm].[ItemTableType]
-
-INSERT INTO @items
-
- (   
-     Id,
-     Name,
-	 Code,
-	 Description,
-	 ItemType,
-	 IsActive,
-	 IsDeleted,
-     ModifiedAt
-
-  )
-
-
-  VALUES
-
-	 (2,'iPhone 17','MOB002','Apple smartphone','Mobile',1,0,GETDATE());
-
-
-EXEC [Itm].[Updateitems]@items=@items;
-
-
-
-	

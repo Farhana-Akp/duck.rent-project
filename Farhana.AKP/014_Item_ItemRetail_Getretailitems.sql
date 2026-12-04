@@ -22,7 +22,6 @@ FROM [Itm].[ItemRetail];
 
 END;
 
-EXEC [itm].[Getretailitems];
 
 
 

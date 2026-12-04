@@ -31,23 +31,3 @@ END;
 
 
 
-DECLARE @items  [Itm].[ItemTypeTableType];
-
-  INSERT INTO @items
-     (
-   
-        Id,
-        Name,
-        Code,
-        Description,
-        IsActive,
-		CreatedAt,
-        ModifiedAt
-     )
-  VALUES
-
-   (8,'LAPTOP','LAP','LENOVO',1,GETDATE(),GETDATE()),
-   (9,'COMPUTER','COM','APPLE',1,GETDATE(),GETDATE());
-
-
-   EXEC  [Itm].[Updateitemtype] @items=@items;

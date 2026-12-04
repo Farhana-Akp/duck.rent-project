@@ -43,12 +43,3 @@ END;
 
 
 
-DECLARE @ids [Itm].[GetAllDetailsTableTypeById] 
-
- INSERT INTO @ids (Id)
-
-  VALUES
-
-    (4);
-
-EXEC [Itm[.[Allitemdeatilsgetbyid] @ids=@ids;

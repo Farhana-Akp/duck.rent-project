@@ -2,7 +2,6 @@
 
 
 
-drop procedure [Itm].[Getallitemdetails];
 
 CREATE PROCEDURE [Itm].[Getallitemdetails]
 
@@ -35,4 +34,3 @@ BEGIN
 
 END;
 
-EXEC [Itm].[Getallitemdetails];

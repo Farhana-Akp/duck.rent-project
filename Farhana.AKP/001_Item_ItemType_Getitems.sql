@@ -26,7 +26,7 @@
  END;
 
 
- EXEC   [Itm].[Getitemtype];
+ 
 
 
 

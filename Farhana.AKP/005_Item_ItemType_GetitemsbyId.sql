@@ -26,12 +26,3 @@ END;
 
 
 
-DECLARE @items [Itm].[ItemTypeTableTypeId]
-
- INSERT INTO @items (Id)
-
-  VALUES
-
-    (8),
-    (9);
-EXEC [Itm].[Getitemtypebyid] @items=@items

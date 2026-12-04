@@ -30,21 +30,3 @@ CREATE PROCEDURE [Itm].[Insertretailitems]
 END;
 
 
-DECLARE @items [Itm].[ItemRetailTableType]
-
-  INSERT INTO @items 
-
-     (
-
-       ItemId,
-	   Amount
-
-	 )
-
-	VALUES
-
-	  (4,80000);
-
-EXEC  [Itm].[Insertretailitems] @items=@items;
-
-

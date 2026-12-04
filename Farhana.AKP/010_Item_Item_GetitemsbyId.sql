@@ -33,12 +33,3 @@ CREATE PROCEDURE [Itm].[GetitemsbyId]
 
 END;
 
-DECLARE @items [Itm].[ItemTableType]
-
- INSERT INTO @items(Id)
-
-   VALUES
-
-    (1);
-
-EXEC [Itm].[GetitemsbyId] @items=@items;

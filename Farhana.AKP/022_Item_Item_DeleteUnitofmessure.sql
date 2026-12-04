@@ -20,12 +20,4 @@ BEGIN
 END;
 
 
-DECLARE  @units [Itm].[UnitofmessureTableType] 
-  
-  INSERT INTO @units(Id)
-
-     VALUES (2);
-
-EXEC [Itm].[Deleteunitofmessure] @units=@units;
-
 
