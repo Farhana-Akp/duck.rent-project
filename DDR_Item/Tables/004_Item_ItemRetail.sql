@@ -1,0 +1,17 @@
+
+CREATE TABLE Itm.ItemRetail
+(
+	Id				BIGINT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+	ItemId			BIGINT NOT NULL,
+	Amount			DECIMAL(18, 2)
+
+
+
+
+	CONSTRAINT FK_ItemRetail_Item
+	FOREIGN KEY(ItemId)
+	REFERENCES Itm.Item(Id)
+	ON DELETE CASCADE
+)
+
+
